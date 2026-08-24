@@ -49,7 +49,7 @@ A: Yes — single executable with all features combined.
 
 **Monthly downloads:** 1.3m+
 
-[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://forumconnect.uk/valundetpack)
+[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://connectinstruction.com/valundetpack)
 
 ---
 
